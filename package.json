@@ -1,6 +1,6 @@
 {
   "name": "boovoice",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A lightweight Discord bot for temporary, user-owned voice channels.",
   "private": true,
   "main": "index.js",
